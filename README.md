@@ -1,1 +1,1 @@
-# Análise do desflorestamento da Caating.
+# Análise do desflorestamento da Caatinga.
