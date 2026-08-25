@@ -1,1 +1,1 @@
-# Análise do desflorestamento no munícipio de Guanambi-BA
+# Análise do desflorestamento da Bahia.
